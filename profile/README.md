@@ -45,7 +45,7 @@ Source repository for base OCI images. Images are maintained with Dockerfiles
 and Docker Buildx Bake manifests, then verified and published through released
 Dagger scenarios. 🐳
 
-### [Helmorph](https://github.com/riftonix/helmorph) 🔁
+### [Helmorph](https://github.com/riftonix/helmorph) ⎈
 
 A Go converter from Kubernetes manifests to universal chart values. It maps
 deployed resources into chart `values.yaml`, applies common-section
