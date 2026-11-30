@@ -45,6 +45,13 @@ Source repository for base OCI images. Images are maintained with Dockerfiles
 and Docker Buildx Bake manifests, then verified and published through released
 Dagger scenarios. 🐳
 
+### [Helmorph](https://github.com/riftonix/helmorph) 🔁
+
+A Go converter from Kubernetes manifests to universal chart values. It maps
+deployed resources into chart `values.yaml`, applies common-section
+optimization, and verifies the result by rendering the chart and comparing it
+to the source manifests. ✨
+
 ### [Kafgres](https://github.com/riftonix/kafgres) 🎯
 
 A minimal Go microservice that periodically reads data from PostgreSQL and
