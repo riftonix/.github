@@ -48,9 +48,8 @@ Dagger scenarios. 🐳
 ### [Helmorph](https://github.com/riftonix/helmorph) ⎈
 
 A Go converter from Kubernetes manifests to universal chart values. It maps
-deployed resources into chart `values.yaml`, applies common-section
-optimization, and verifies the result by rendering the chart and comparing it
-to the source manifests. ✨
+deployed resources into chart `values.yaml` and applies common-section
+optimization. ✨
 
 ### [Kafgres](https://github.com/riftonix/kafgres) 🎯
 
