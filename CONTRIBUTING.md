@@ -29,7 +29,7 @@ Report security issues privately. See the [RiftOniX Security Policy](https://git
 ## Open a pull request
 
 We use [GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow):
-make changes on a short-lived branch and merge them through a pull request.
+make changes on a short-lived branch and open a pull request for review.
 
 ```mermaid
 flowchart LR
@@ -38,8 +38,8 @@ flowchart LR
     C --> D[Open a PR upstream]
     D --> E[CI and review]
     E -->|Changes needed| C
-    E -->|Approved and checks pass| F[Merge]
-    F --> G[Delete the branch]
+    E -->|Approved and required checks pass| F[Maintainer merges the PR]
+    F --> G[Author can delete the fork branch]
 ```
 
 1. Fork the repository and create a branch from its default branch.
@@ -53,6 +53,8 @@ flowchart LR
    related issue or explain why there isn't one.
 5. Check CI and respond to review feedback. GitHub may require a maintainer to
    approve the initial workflow run for a PR from a fork.
+6. A maintainer merges the PR after it is approved and all required checks pass.
+   After the merge, you can delete the branch in your fork.
 
 ## License
 

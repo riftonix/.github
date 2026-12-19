@@ -1,0 +1,37 @@
+name: Bug report
+description: Report behavior that does not match what you expected.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not report vulnerabilities in public issues. Follow the
+        [RiftOniX Security Policy](https://github.com/riftonix/.github/blob/master/SECURITY.md)
+        to report them privately.
+  - type: input
+    id: version
+    attributes:
+      label: Project version
+      description: Which release, image tag, or commit were you using?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Provide the smallest example that reproduces the bug. Include relevant commands, configuration, and tool versions. Remove credentials and private data.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happened instead? Include relevant error messages or sanitized logs if available.
+    validations:
+      required: true
