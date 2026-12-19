@@ -28,9 +28,24 @@ Report security issues privately. See the [RiftOniX Security Policy](https://git
 
 ## Open a pull request
 
+We use [GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow):
+make changes on a short-lived branch and merge them through a pull request.
+
+```mermaid
+flowchart LR
+    A[Upstream default branch] --> B[Branch in your fork]
+    B --> C[Commit and push changes]
+    C --> D[Open a PR upstream]
+    D --> E[CI and review]
+    E -->|Changes needed| C
+    E -->|Approved and checks pass| F[Merge]
+    F --> G[Delete the branch]
+```
+
 1. Fork the repository and create a branch from its default branch.
 2. Keep the PR focused on one logical change and follow the project's existing
    style. Update affected tests and documentation where relevant.
+   Use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) for commit messages.
 3. Run the checks documented by the project. If you could not run a check,
    say why in the PR.
 4. Open the PR against the upstream default branch unless the project directs
