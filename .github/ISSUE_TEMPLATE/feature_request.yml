@@ -1,0 +1,33 @@
+name: Feature request
+description: Suggest a new feature or an improvement to an existing one.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not report vulnerabilities in public issues. Follow the
+        [RiftOniX Security Policy](https://github.com/riftonix/.github/blob/master/SECURITY.md)
+        to report them privately.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What are you trying to do, and what gets in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: What would you like to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: How do you work around the problem today? What other options have you considered?
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Include any relevant examples, screenshots, or links. Remove credentials and private data.
